@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFERY.KZ - Сообщество фиферов Казахстана</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        fifa: {
+                            dark: '#0f172a',
+                            accent: '#34d399',
+                            secondary: '#a78bfa',
+                            card: '#1e293b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1551280857-2b9bbe52cfcd?auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .countdown-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            border-radius: 8px;
+            padding: 10px;
+            min-width: 70px;
+        }
+    </style>
+</head>
+<body class="bg-fifa-dark text-white">
+
+    <nav class="border-b border-gray-800 bg-fifa-dark/90 sticky top-0 z-50 backdrop-blur">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+            <div class="text-2xl font-bold tracking-tighter">
+                FIFERY<span class="text-fifa-accent">.KZ</span>
+            </div>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#news" class="hover:text-fifa-accent transition">Новости</a>
+                <a href="#tournaments" class="hover:text-fifa-accent transition">Турниры</a>
+                <a href="#rating" class="hover:text-fifa-accent transition">Рейтинг</a>
+                <button class="bg-fifa-accent text-fifa-dark px-4 py-1.5 rounded-full font-bold">Войти</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-bg py-20 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-block mb-4 px-4 py-1 border border-fifa-secondary rounded-full text-fifa-secondary text-sm font-bold uppercase tracking-widest">
+                Event: Team of the Year 26
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">До выхода <span class="text-fifa-accent text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600">TOTY</span> осталось:</h1>
+            
+            <div id="countdown" class="flex justify-center gap-4 mb-10 text-2xl md:text-4xl font-mono">
+                <div class="countdown-item"><span id="days">00</span><div class="text-xs uppercase font-sans mt-1">дн</div></div>
+                <div class="countdown-item"><span id="hours">00</span><div class="text-xs uppercase font-sans mt-1">час</div></div>
+                <div class="countdown-item"><span id="minutes">00</span><div class="text-xs uppercase font-sans mt-1">мин</div></div>
+                <div class="countdown-item"><span id="seconds">00</span><div class="text-xs uppercase font-sans mt-1">сек</div></div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#tournaments" class="bg-fifa-accent text-fifa-dark px-8 py-3 rounded-lg font-bold hover:scale-105 transition">Участвовать в турнире</a>
+                <button onclick="window.location.href='#news'" class="bg-white/10 px-8 py-3 rounded-lg font-bold hover:bg-white/20 transition">Читать гайды</button>
+            </div>
+        </div>
+    </div>
+
+    <section id="news" class="py-16 max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold mb-8 border-l-4 border-fifa-accent pl-4">Новости EA FC 26</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <article class="bg-fifa-card rounded-xl overflow-hidden shadow-lg border border-gray-800">
+                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=500&q=60" class="w-full h-48 object-cover">
+                <div class="p-5">
+                    <span class="bg-yellow-500/20 text-yellow-500 text-[10px] font-bold px-2 py-1 rounded">ГОРЯЧЕЕ</span>
+                    <h3 class="text-lg font-bold mt-3">Голосование TOTY официально открыто!</h3>
+                    <p class="text-gray-400 text-sm mt-2">EA Sports запустили портал для выбора 11 лучших игроков года. Кто достоин войти в историю?</p>
+                </div>
+            </article>
+            <article class="bg-fifa-card rounded-xl overflow-hidden shadow-lg border border-gray-800">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=500&q=60" class="w-full h-48 object-cover">
+                <div class="p-5">
+                    <span class="bg-fifa-accent/20 text-fifa-accent text-[10px] font-bold px-2 py-1 rounded">ОБНОВЛЕНИЕ</span>
+                    <h3 class="text-lg font-bold mt-3">Разбор патча 1.14: Нерф тривелы</h3>
+                    <p class="text-gray-400 text-sm mt-2">Разработчики порезали точность ударов шведой. Теперь нужно больше полагаться на прямые удары.</p>
+                </div>
+            </article>
+            <article class="bg-fifa-card rounded-xl overflow-hidden shadow-lg border border-gray-800">
+                <img src="https://images.unsplash.com/photo-1551290464-67293527827e?auto=format&fit=crop&w=500&q=60" class="w-full h-48 object-cover">
+                <div class="p-5">
+                    <span class="bg-red-500/20 text-red-500 text-[10px] font-bold px-2 py-1 rounded">УТЕЧКИ</span>
+                    <h3 class="text-lg font-bold mt-3">Time Warp: Роналду в новой команде?</h3>
+                    <p class="text-gray-400 text-sm mt-2">Инсайдеры сообщают, что CR7 получит спецкарту 94 OVR с безумным дриблингом уже в пятницу.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="tournaments" class="py-16 bg-gray-900/50 px-4">
+        <div class="max-w-7xl mx-auto text-center mb-10">
+            <h2 class="text-3xl font-bold italic underline decoration-fifa-accent">Турниры Казахстана</h2>
+        </div>
+        <div class="max-w-3xl mx-auto bg-fifa-card border-2 border-fifa-accent rounded-2xl p-6 shadow-[0_0_20px_rgba(52,211,153,0.2)]">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-left">
+                    <div class="text-sm text-fifa-accent font-bold">ОТКРЫТА РЕГИСТРАЦИЯ</div>
+                    <h3 class="text-2xl font-bold">Qazaqstan Cup #1 (2026)</h3>
+                    <p class="text-gray-400">Призовой фонд: 20 000 ₸ + 12k FC Points</p>
+                </div>
+                <button onclick="document.getElementById('regModal').classList.remove('hidden')" class="bg-white text-black px-8 py-3 rounded-lg font-bold hover:bg-fifa-accent transition">Участвовать</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-gray-800 text-gray-500 text-xs">
+        <p>© 2026 FIFERY.KZ - Лучшее комьюнити игроков РК. Сделано для фиферов.</p>
+    </footer>
+
+    <div id="regModal" class="fixed inset-0 bg-black/90 hidden items-center justify-center z-[100] p-4 backdrop-blur">
+        <div class="bg-fifa-card border border-gray-700 p-8 rounded-xl max-w-md w-full relative">
+            <button onclick="document.getElementById('regModal').classList.add('hidden')" class="absolute top-4 right-4">✕</button>
+            <h3 class="text-xl font-bold mb-6">Подать заявку</h3>
+            <form class="space-y-4">
+                <input type="text" placeholder="Никнейм" class="w-full bg-gray-900 border border-gray-700 p-3 rounded text-white" required>
+                <input type="tel" placeholder="WhatsApp +7..." class="w-full bg-gray-900 border border-gray-700 p-3 rounded text-white" required>
+                <select class="w-full bg-gray-900 border border-gray-700 p-3 rounded text-white">
+                    <option>PS5</option><option>Xbox Series</option><option>PC</option>
+                </select>
+                <button type="submit" class="w-full bg-fifa-accent text-fifa-dark font-bold py-3 rounded">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function updateTimer() {
+            const totyDate = new Date('January 16, 2026 21:00:00').getTime();
+            const now = new Date().getTime();
+            const diff = totyDate - now;
+
+            if (diff > 0) {
+                const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = d.toString().padStart(2, '0');
+                document.getElementById('hours').innerText = h.toString().padStart(2, '0');
+                document.getElementById('minutes').innerText = m.toString().padStart(2, '0');
+                document.getElementById('seconds').innerText = s.toString().padStart(2, '0');
+            }
+        }
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
